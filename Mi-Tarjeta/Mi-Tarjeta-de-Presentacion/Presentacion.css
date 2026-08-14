@@ -1,0 +1,43 @@
+body {
+   text-align: center;
+}
+.header {
+    padding: 25px;
+}
+
+div {
+    width: 700px;
+    margin:100px auto;
+    padding: 40px ;
+    background-color: rgb(209, 226, 232);
+    text-align: center;
+    
+}
+
+p {
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 17px;
+    padding: 5px;
+}
+
+.section {
+    text-align: center;
+}
+.nav {
+    background-color: aliceblue;
+    margin: 0 75px auto;
+}
+.nav li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px 50px;
+
+    
+}
+.footer {
+    text-align: left;
+}
+.iside {
+    text-align: 5px right;
+}
